@@ -1,0 +1,11 @@
+numpy~=2.2.2
+pandas~=2.2.3
+scipy~=1.15.1
+scikit-learn~=1.6.1
+networkx
+torch
+torch-cluster
+torch-geometric
+torch-scatter
+torch-sparse
+tqdm
